@@ -11,7 +11,7 @@ The AI House Price Estimator is a machine learning application designed to estim
 - Interactive user interface developed using Gradio.
 
 ## Dataset
-The project uses the King County House Sales dataset, which contains 21,613 observations and 21 original variables, including house prices, square footage, bedrooms, bathrooms, location, and other property characteristics.
+The project uses the King County House Sales dataset, which contains 21,613 observations and 21 original variables, including house prices, square footage, bedrooms, bathrooms, location, and other property characteristics. The dataset is included in this GitHub repository and is automatically loaded into the notebook, eliminating the need for users to manually upload the CSV file.
 
 ## Machine Learning Models
 Two linear regression models were developed:
@@ -19,6 +19,17 @@ Two linear regression models were developed:
 - A simplified prediction model using only the number of bedrooms.
 
 Model performance is evaluated using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R-squared (R²).
+## Model Performance
+
+Both linear regression models were evaluated using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R-squared (R²).
+
+| Evaluation Metric | Detailed Model | Bedroom-Only Model |
+|---|---:|---:|
+| MAE | $143,194.09 | $226,315.74 |
+| RMSE | $228,675.32 | $370,014.60 |
+| R² | 0.6541 | 0.0944 |
+
+The detailed model explains approximately 65.41% of the variation in house prices, while the bedroom-only model explains approximately 9.44%. These results demonstrate the importance of incorporating multiple property characteristics when predicting house prices. Although the bedroom-only model provides a quicker estimate, the detailed model provides more accurate predictions.
 
 ## Technologies Used
 - Python
