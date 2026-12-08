@@ -1,0 +1,7 @@
+
+pandas
+numpy
+scikit-learn
+google-genai
+gradio
+matplotlib
